@@ -1,0 +1,21 @@
+config_version=5
+
+[application]
+
+config/name="Pan Zoom Skill Tree"
+run/main_scene="res://addons/pan_zoom_skill_tree/demo.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://addons/pan_zoom_skill_tree/icon.png"
+
+[display]
+
+window/size/viewport_width=1200
+window/size/viewport_height=630
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.032, 0.044, 0.099, 1)

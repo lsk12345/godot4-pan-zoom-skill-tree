@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.png binary
+
+/** export-ignore
+/README* export-ignore
+/docs export-ignore
+/docs/** export-ignore
+/.github export-ignore
+/.github/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
+/LICENSE !export-ignore
